@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# AutoGate 命令入口：把子命令转发给 Python 包 /opt/autogate/autogate。
+# 这样整个控制面板都是 Python，不再有旧版 gate.sh 那 600 行 bash。
+exec env PYTHONPATH=/opt/autogate python3 -m autogate "$@"
